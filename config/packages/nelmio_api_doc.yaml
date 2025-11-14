@@ -1,0 +1,16 @@
+nelmio_api_doc:
+    documentation:
+        info:
+            title: WeatherBoard API
+            description: >
+                API REST Symfony pour gérer des prévisions météo fictives.
+                Les routes POST et DELETE nécessitent une clé d’accès (X-API-KEY).
+            version: 1.0.0
+        components:
+            securitySchemes:
+                ApiKeyAuth:
+                    type: apiKey
+                    in: header
+                    name: X-API-KEY
+        security:
+            - ApiKeyAuth: []
